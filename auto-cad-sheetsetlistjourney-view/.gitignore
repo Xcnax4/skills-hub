@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+scratch/
+_probe_*.png
+_crop_*.png
+_tab_*.png
+_sidebar_*.png
+_after_*.png
+_live_*.png
+.idea/
+.vscode/
